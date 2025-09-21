@@ -1,0 +1,7 @@
+C:\Users\Admin\source\repos\Exercise5.2\Exercise5.2\bin\Debug\Exercise5.2.exe.config
+C:\Users\Admin\source\repos\Exercise5.2\Exercise5.2\bin\Debug\Exercise5.2.exe
+C:\Users\Admin\source\repos\Exercise5.2\Exercise5.2\bin\Debug\Exercise5.2.pdb
+C:\Users\Admin\source\repos\Exercise5.2\Exercise5.2\obj\Debug\Exercise5.2.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\Exercise5.2\Exercise5.2\obj\Debug\Exercise5.2.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Exercise5.2\Exercise5.2\obj\Debug\Exercise5.2.exe
+C:\Users\Admin\source\repos\Exercise5.2\Exercise5.2\obj\Debug\Exercise5.2.pdb
